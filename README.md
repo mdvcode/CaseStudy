@@ -18,12 +18,15 @@ A React application for browsing patient data from a FHIR R4 server.
 1. Install dependencies:
 
 ```bash
+cd frontend
 npm install
 ```
 
 2. Start the development server:
 
 ```bash
+cd frontend
+npm install
 npm start
 ```
 
