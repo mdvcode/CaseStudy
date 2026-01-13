@@ -1,0 +1,12 @@
+# IDE
+.idea/
+*.iml
+
+
+# OS
+.DS_Store
+
+# Node
+frontend/node_modules/
+frontend/build/
+frontend/.env
