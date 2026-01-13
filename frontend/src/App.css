@@ -1,0 +1,144 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #1a1a1a;
+}
+
+.header a:hover {
+  text-decoration: none;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Patient list */
+.page-title {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+}
+
+.total-count {
+  color: #666;
+  margin: 0 0 16px 0;
+  font-size: 14px;
+}
+
+.patient-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.patient-item {
+  padding: 12px 16px;
+  background: #fff;
+  border-radius: 6px;
+  border: 1px solid #e8e8e8;
+  transition: all 0.2s;
+}
+
+.patient-item:hover {
+  border-color: #0066cc;
+  box-shadow: 0 2px 4px rgba(0, 102, 204, 0.1);
+}
+
+.patient-item a {
+  display: block;
+  font-weight: 500;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.pagination .page-info {
+  color: #666;
+  font-size: 14px;
+  min-width: 100px;
+  text-align: center;
+}
+
+/* Patient detail */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.patient-detail {
+  margin-top: 16px;
+}
+
+.detail-row {
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  gap: 12px;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #666;
+  min-width: 100px;
+}
+
+.detail-value {
+  color: #1a1a1a;
+}
+
+.address-list {
+  margin: 8px 0 0 0;
+}
+
+.address-list li {
+  padding: 4px 0;
+}
+
+/* States */
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.error {
+  padding: 16px;
+  background: #fff5f5;
+  border: 1px solid #fed7d7;
+  border-radius: 6px;
+  color: #c53030;
+}
+
+.empty {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
