@@ -1,28 +1,40 @@
 # FHIR Patients
 
-A React application for browsing patient data from a FHIR R4 server.
+**React and TypeScript patient browser built against a public FHIR R4 API.**
+
+## Overview
+
+FHIR Patients is a frontend case study for consuming healthcare data through the FHIR standard. The application turns raw Patient resources into a clear list and detail experience while keeping API access and presentation concerns separate.
 
 ## Features
 
-- Patient list with pagination
-- Patient detail view (name, gender, birth date, addresses)
-- FHIR R4 API integration (using public HAPI FHIR server)
+- Paginated patient list loaded from a FHIR R4 endpoint
+- Dedicated patient detail route
+- Typed normalization of FHIR resource fields
+- Human-readable handling of names, identifiers, addresses, gender, and dates
+- Loading, empty, and API error states
+- Component and utility tests with React Testing Library
 
-## Prerequisites
+## Architecture
 
-- Node.js 16+
-- npm 8+
+- API layer responsible for FHIR requests and response parsing
+- TypeScript models defining the application-facing patient shape
+- Reusable formatting utilities for optional and nested FHIR fields
+- Route-level list and detail views
+- Components focused on presentation rather than network logic
 
-## Getting Started
+## Engineering focus
 
-1. Install dependencies:
+- Creating typed boundaries around a flexible external data standard
+- Handling incomplete and variably structured healthcare records defensively
+- Keeping routing, API access, transformation, and UI responsibilities distinct
+- Designing meaningful states for real external API latency and failures
 
-```bash
-cd frontend
-npm install
-```
+## Technology
 
-2. Start the development server:
+React 19, TypeScript, React Router, React Testing Library, and the HAPI FHIR R4 public test server.
+
+## Run locally
 
 ```bash
 cd frontend
@@ -30,45 +42,16 @@ npm install
 npm start
 ```
 
-3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+Use the available test script to run the component and utility test suite.
 
-## Available Scripts
+## Data source and privacy
 
-### `npm start`
+The application uses a public FHIR demonstration endpoint and does not persist patient data. It is intended as a technical portfolio and learning project, not for clinical use.
 
-Runs the app in development mode at [http://localhost:3000](http://localhost:3000).
+## What this project shows
 
-### `npm test`
-
-Launches the test runner in interactive watch mode.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.
-
-## Project Structure
-
-```
-src/
-├── api/
-│   ├── fhirClient.ts    # FHIR API client with error handling
-│   └── patients.ts      # Patient-specific API functions
-├── pages/
-│   ├── PatientListPage.tsx    # Patient list with pagination
-│   └── PatientDetailPage.tsx  # Patient detail view
-├── types/
-│   └── fhir.ts          # FHIR type definitions
-├── utils/
-│   └── patient.ts       # Patient utility functions
-├── App.tsx              # Main app with routing
-├── App.css              # Application styles
-└── index.tsx            # Entry point
-```
-
-## API
-
-This app uses the public [HAPI FHIR R4 Server](https://hapi.fhir.org/baseR4) as a data source.
+The repository demonstrates frontend integration with a domain-specific API, resilient data transformation, typed React architecture, and user-friendly presentation of complex records.
 
 ## License
 
-MIT
+GPL-3.0.
